@@ -9,7 +9,7 @@ async function sendQuestion(question){
   suggestions.style.display="none";addMessage(q,"user");input.value="";input.disabled=true;
   const typing=document.createElement("div");typing.className="typing";typing.textContent="Assistant is thinking…";messages.appendChild(typing);messages.scrollTop=messages.scrollHeight;
   try{
-    const response=await fetch("https://YOUR-VERCEL-PROJECT.vercel.app/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q})});
+    const response=await fetch("https://vaisak-portfolio.vercel.app/api/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:q})});
     const data=await response.json().catch(()=>({}));
     if(!response.ok)throw new Error(data.error||"The assistant is temporarily unavailable.");
     addMessage(data.answer||"I couldn't find an answer in the CV information.","bot");
