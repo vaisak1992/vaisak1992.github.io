@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Vaisak K Dev — DevOps Engineer. Explore AWS, Terraform, Docker, CI/CD, Linux and cloud deployment projects.">
+  <meta name="keywords" content="Vaisak K Dev, DevOps Engineer, AWS, Terraform, Docker, CI/CD, Linux, GitHub Actions">
+  <meta property="og:title" content="Vaisak K Dev | DevOps Engineer">
+  <meta property="og:description" content="DevOps portfolio showcasing cloud infrastructure, automation and deployment projects.">
+  <meta property="og:type" content="website">
+  <title>Vaisak K Dev | DevOps Engineer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23080d18'/%3E%3Ctext x='50' y='66' font-size='48' text-anchor='middle' fill='%2367e8f9' font-family='Arial'%3EVK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script type="application/ld+json" id="person-schema">{}</script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Vaisak home"><span class="brand-mark">VK</span><span>VAISAK<span class="accent">.DEV</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+      <a class="nav-cta" href="#contact">Let's connect <span>↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES <span class="eyebrow-line"></span></div>
+        <p class="hero-kicker">Hello, I'm</p>
+        <h1 id="heroName">Vaisak K Dev<span class="accent">.</span></h1>
+        <h2 id="heroTitle">DevOps Engineer</h2>
+        <p class="hero-intro" id="heroSummary">Building reliable cloud infrastructure, automating delivery pipelines and simplifying deployments.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span>↘</span></a><a class="button button-ghost" id="downloadCv" href="#" target="_blank" rel="noopener">View CV <span>↗</span></a></div>
+        <div class="hero-social" id="heroSocial"></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="terminal-card">
+          <div class="terminal-top"><div class="traffic"><i></i><i></i><i></i></div><span>vaisak@cloud: ~</span><span class="terminal-dots">•••</span></div>
+          <div class="terminal-body">
+            <p><span class="terminal-muted">➜</span> <span class="terminal-green">whoami</span></p><p class="terminal-output">DevOps Engineer</p>
+            <p><span class="terminal-muted">➜</span> <span class="terminal-green">focus --areas</span></p>
+            <p class="terminal-output">AWS · CI/CD · Docker<br>Terraform · Linux · Automation</p>
+            <p><span class="terminal-muted">➜</span> <span class="terminal-green">status</span></p><p class="terminal-output"><span class="terminal-live">●</span> Building & learning</p>
+            <p class="terminal-prompt"><span class="terminal-muted">➜</span> <span class="cursor"></span></p>
+          </div>
+        </div>
+        <div class="float-chip chip-top">☁️ &nbsp; Cloud infrastructure</div><div class="float-chip chip-bottom">⚙️ &nbsp; Automation first</div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+    <section class="section-wrap section-block" id="about">
+      <div class="section-heading"><span class="section-index">01 / ABOUT</span><h2>Turning infrastructure<br>into <span class="accent">solutions.</span></h2></div>
+      <div class="about-grid"><div class="about-copy"><p id="aboutSummary"></p><p>I enjoy improving deployment workflows, managing cloud resources and building repeatable infrastructure that helps applications run reliably.</p><div class="quick-facts" id="quickFacts"></div></div><div class="about-card"><div class="about-card-icon">⌘</div><h3>What I bring</h3><ul><li>Infrastructure as Code mindset</li><li>Automated build & deployment workflows</li><li>Container-based application delivery</li><li>Linux administration & troubleshooting</li><li>Cloud networking and secure access practices</li></ul></div></div>
+    </section>
+    <section class="section-wrap section-block" id="skills">
+      <div class="section-heading"><span class="section-index">02 / TOOLKIT</span><h2>Skills & <span class="accent">technologies.</span></h2><p class="section-subtitle">Tools and technologies listed in my professional experience.</p></div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+    <section class="section-wrap section-block" id="experience">
+      <div class="section-heading"><span class="section-index">03 / JOURNEY</span><h2>Professional <span class="accent">experience.</span></h2></div>
+      <div class="timeline" id="experienceList"></div>
+    </section>
+    <section class="section-wrap section-block" id="projects">
+      <div class="section-heading"><span class="section-index">04 / SELECTED WORK</span><h2>Projects I've <span class="accent">worked on.</span></h2><p class="section-subtitle">Cloud deployments, automation and full-stack application delivery.</p></div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+    <section class="section-wrap section-block" id="education">
+      <div class="section-heading"><span class="section-index">05 / BACKGROUND</span><h2>Education & <span class="accent">languages.</span></h2></div>
+      <div class="background-grid"><div class="background-card"><span class="card-label">EDUCATION</span><div id="educationList"></div></div><div class="background-card"><span class="card-label">LANGUAGES</span><div class="language-list" id="languageList"></div></div></div>
+    </section>
+    <section class="section-wrap contact-section" id="contact">
+      <div class="contact-panel"><div><span class="section-index">06 / CONTACT</span><h2>Have a project<br>in <span class="accent">mind?</span></h2><p>I'm interested in DevOps and cloud engineering opportunities. Let's connect.</p></div><div class="contact-links" id="contactLinks"></div></div>
+    </section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="brand-mark">VK</span><span>VAISAK<span class="accent">.DEV</span></span></a><span>Designed & built with curiosity.</span><a href="#home">Back to top ↑</a></footer>
+
+  <button class="chat-launcher" id="chatLauncher" aria-label="Open AI portfolio assistant"><span class="chat-launcher-icon">✳</span><span>Ask my AI assistant</span><span class="launcher-pulse"></span></button>
+  <aside class="chat-panel" id="chatPanel" aria-label="AI portfolio assistant" aria-hidden="true">
+    <div class="chat-header"><div class="bot-avatar">✳</div><div class="chat-heading"><strong>Vaisak's AI Assistant</strong><span><i></i> Ask about my professional profile</span></div><button id="chatClose" aria-label="Close chat">×</button></div>
+    <div class="chat-messages" id="chatMessages"><div class="message bot-message"><div class="message-avatar">✳</div><div class="message-bubble">Hi! I'm Vaisak's portfolio assistant. Ask me about his DevOps experience, AWS skills or projects.</div></div></div>
+    <div class="suggestions" id="chatSuggestions"><button>What AWS services does Vaisak know?</button><button>Tell me about his projects</button><button>Summarise his experience</button></div>
+    <form class="chat-form" id="chatForm"><input id="chatInput" type="text" maxlength="600" placeholder="Ask a question about Vaisak..." autocomplete="off" aria-label="Your question"><button type="submit" aria-label="Send message">↑</button></form>
+    <p class="chat-footnote">Answers are generated from the CV information provided.</p>
+  </aside>
+  <script src="assets/js/app.js"></script><script src="assets/js/chatbot.js"></script>
+</body>
+</html>

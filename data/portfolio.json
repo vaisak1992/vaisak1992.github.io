@@ -1,0 +1,169 @@
+{
+  "profile": {
+    "name": "Vaisak K Dev",
+    "title": "DevOps Engineer",
+    "location": "Nilambur, Kerala, India",
+    "email": "vaisakkdev@gmail.com",
+    "phone": "+91 9446987337",
+    "linkedin": "https://linkedin.com/in/vaisak-dev-9629843a",
+    "github": "https://github.com/vaisak1992",
+    "summary": "DevOps Engineer with 2+ years of hands-on experience in CI/CD automation, containerization, cloud infrastructure, and infrastructure as code (IaC). Skilled in deploying and managing production applications on AWS (EC2, S3, CloudFront, Route53, IAM, ACM, ECR). Proficient in building automated deployment pipelines using GitHub Actions, containerizing applications with Docker, and provisioning infrastructure with Terraform. Experienced in Linux server administration, Nginx reverse proxy configuration, and SSL/TLS management."
+  },
+  "skills": [
+    {
+      "category": "Cloud & Infrastructure",
+      "items": [
+        "AWS EC2",
+        "AWS S3",
+        "CloudFront",
+        "Route 53",
+        "IAM",
+        "ACM",
+        "Amazon ECR",
+        "Terraform"
+      ]
+    },
+    {
+      "category": "Containerization & CI/CD",
+      "items": [
+        "Docker",
+        "Amazon ECR",
+        "GitHub Actions",
+        "Jenkins",
+        "Git"
+      ]
+    },
+    {
+      "category": "Web Server & Networking",
+      "items": [
+        "Nginx",
+        "Reverse Proxy",
+        "DNS Management",
+        "SSL/TLS",
+        "CDN Setup"
+      ]
+    },
+    {
+      "category": "Operating Systems",
+      "items": [
+        "Linux Administration",
+        "Troubleshooting",
+        "Networking"
+      ]
+    },
+    {
+      "category": "Web Technologies",
+      "items": [
+        "Node.js",
+        "React",
+        "REST API Deployment",
+        "Microservices"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "DevOps Engineer",
+      "company": "Chaavie Solutions",
+      "period": "Sep 2022 – Present",
+      "highlights": [
+        "Built and maintained CI/CD pipelines using GitHub Actions, eliminating manual deployment steps across 2 production applications and reducing deployment time significantly.",
+        "Containerized Node.js backend applications using Docker; managed and versioned images via Amazon ECR for streamlined deployments.",
+        "Provisioned and managed AWS infrastructure (EC2, S3, ECR, CloudFront) using Terraform, enabling reproducible, version-controlled environments.",
+        "Configured Nginx as a reverse proxy to route traffic across multiple containerized microservices on a single EC2 instance.",
+        "Deployed React frontends to AWS S3 with CloudFront CDN.",
+        "Implemented SSL/TLS certificates using AWS Certificate Manager (ACM) and Let's Encrypt.",
+        "Managed DNS routing for multiple subdomains using AWS Route 53.",
+        "Created IAM users and policies following least-privilege principles.",
+        "Deployed Node.js Express REST API backends on EC2, configuring Nginx to proxy API traffic to Docker containers.",
+        "Performed Linux server troubleshooting, monitoring, log analysis, and performance optimization."
+      ]
+    },
+    {
+      "role": "Junior Systems Engineer",
+      "company": "VIPoint Solutions Pvt Ltd",
+      "period": "May 2022 – Sep 2022",
+      "highlights": [
+        "Monitored Linux servers for uptime and performance across multiple client environments.",
+        "Troubleshot login failures, server issues, and website downtime to minimize client disruption.",
+        "Managed server credentials and access controls."
+      ]
+    },
+    {
+      "role": "Linux Server Administrator",
+      "company": "Keyshell IT Solutions",
+      "period": "Jul 2021 – Feb 2022",
+      "highlights": [
+        "Provided technical support for Linux hosting environments.",
+        "Assisted clients in resolving server configuration and performance issues."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Full-Stack Blog Platform – Multi-App Cloud Deployment",
+      "description": "Deployed two full-stack applications (Kosmos & Blog Now) on a single AWS EC2 instance using Docker containerization, demonstrating multi-tenant hosting architecture.",
+      "highlights": [
+        "Configured Nginx as a reverse proxy to route traffic between multiple microservices based on domain names.",
+        "Provisioned AWS infrastructure (S3, ECR, CloudFront) using Terraform.",
+        "Implemented end-to-end CI/CD pipelines using GitHub Actions for automated build, test, and deployment.",
+        "Configured SSL certificates via Let's Encrypt and managed DNS records in AWS Route 53."
+      ],
+      "stack": [
+        "AWS EC2",
+        "Docker",
+        "Nginx",
+        "Terraform",
+        "GitHub Actions",
+        "Route 53",
+        "Let's Encrypt"
+      ]
+    },
+    {
+      "name": "Weather Forecast Application – Cloud Deployment Project",
+      "description": "Developed and deployed a full-stack weather application with a React frontend and Node.js backend on AWS.",
+      "highlights": [
+        "Built a CI/CD pipeline using GitHub Actions for automated build and deployment on every push.",
+        "Containerized the backend with Docker and deployed to AWS EC2; frontend served via S3 and CloudFront CDN.",
+        "Configured HTTPS using AWS Certificate Manager (ACM) and managed DNS via Route 53.",
+        "Created and managed IAM users and policies following least-privilege security principles."
+      ],
+      "stack": [
+        "React",
+        "Node.js",
+        "Docker",
+        "AWS EC2",
+        "S3",
+        "CloudFront",
+        "GitHub Actions",
+        "ACM"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "qualification": "B.Tech in Mechanical Engineering",
+      "institution": "Amrita Vishwa Vidyapeetham, Coimbatore",
+      "period": "2010 – 2014"
+    }
+  ],
+  "languages": [
+    {
+      "name": "English",
+      "level": "Professional Proficiency"
+    },
+    {
+      "name": "Malayalam",
+      "level": "Native"
+    },
+    {
+      "name": "Tamil",
+      "level": "Limited Working Proficiency"
+    },
+    {
+      "name": "Kannada",
+      "level": "Limited Working Proficiency"
+    }
+  ],
+  "lastUpdated": "2026-11-28"
+}
