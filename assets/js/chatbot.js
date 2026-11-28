@@ -77,6 +77,7 @@ function renderMarkdown(text) {
     }
 
     const heading = trimmed.match(/^#{1,3}\s+(.+)$/);
+
     if (heading) {
       flushParagraph();
       closeList();
@@ -141,6 +142,7 @@ function addMessage(text, who, markdown = false) {
   messages.scrollTop = messages.scrollHeight;
 }
 
+// Send a question and handle different API responses.
 async function sendQuestion(question) {
   const q = question.trim();
 
@@ -155,7 +157,7 @@ async function sendQuestion(question) {
 
   const typing = document.createElement("div");
   typing.className = "typing";
-  typing.textContent = "Assistant is thinking…";
+  typing.textContent = "Assistant is thinking...";
 
   messages.appendChild(typing);
   messages.scrollTop = messages.scrollHeight;
@@ -173,12 +175,43 @@ async function sendQuestion(question) {
 
     const data = await response.json().catch(() => ({}));
 
-    if (!response.ok) {
-      throw new Error(
-        data.error || "The assistant is temporarily unavailable."
+    // Rate limit reached.
+    if (response.status === 429) {
+      addMessage(
+        "You've reached the chat message limit. Please wait a few minutes before asking another question.",
+        "bot"
       );
+      return;
     }
 
+    // Backend unavailable.
+    if (response.status === 503) {
+      addMessage(
+        "The chat service is temporarily unavailable because of a server-side issue. Please try again shortly.",
+        "bot"
+      );
+      return;
+    }
+
+    // Gemini or upstream AI service error.
+    if (response.status === 502) {
+      addMessage(
+        "The AI provider is temporarily unavailable. Please try again shortly.",
+        "bot"
+      );
+      return;
+    }
+
+    // Other HTTP errors.
+    if (!response.ok) {
+      addMessage(
+        data.error || `The request failed (HTTP ${response.status}). Please try again later.`,
+        "bot"
+      );
+      return;
+    }
+
+    // Successful response.
     addMessage(
       data.answer || "I couldn't find an answer in the CV information.",
       "bot",
@@ -186,8 +219,9 @@ async function sendQuestion(question) {
     );
 
   } catch (error) {
+    // Network or connection failure.
     addMessage(
-      `I couldn't reach the AI service. ${error.message}`,
+      "Unable to connect to the chat service. Please check your internet connection and try again.",
       "bot"
     );
 
@@ -198,11 +232,13 @@ async function sendQuestion(question) {
   }
 }
 
+// Handle chat form submission.
 form.addEventListener("submit", event => {
   event.preventDefault();
   sendQuestion(input.value);
 });
 
+// Handle suggested questions.
 suggestions.querySelectorAll("button").forEach(button => {
   button.addEventListener("click", () => {
     sendQuestion(button.textContent);
